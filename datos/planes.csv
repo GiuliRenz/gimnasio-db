@@ -1,0 +1,5 @@
+plan_id,nombre,clases_semanales,incluye_musculacion,descripcion
+1,Musculación,0,True,Acceso libre a sala de musculación
+2,Clases 2x semana,2,False,Hasta 2 clases grupales por semana
+3,Pase Libre,,True,Musculación + clases ilimitadas
+4,Pase Libre Estudiante,,True,Pase Libre con descuento para estudiantes
